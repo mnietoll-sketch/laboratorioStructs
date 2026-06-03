@@ -18,6 +18,10 @@ int isAlNum(char c){
 	return isAlpha(c) || isNum(c);
 }
 
+int isAlNumUnderline(char c){
+	return isAlNum(c) || c == '_';
+}
+
 int getWord(char* word, int lim){
 	int c;
 	char *w = word;
@@ -35,7 +39,7 @@ int getWord(char* word, int lim){
 	}
 
 	for(; --lim > 0; w++){
-		if(!isAlNum(*w = getchar())){
+		if(!isAlNumUnderline(*w = getchar())){
 			ungetc(*w, stdin);
 			break;
 		}
