@@ -5,6 +5,10 @@ int isSpace(char c);
 
 int isAplha(char c);
 
+int isNum(char c);
+
+int isAlNum(char c);
+
 int getWord(char* word, int limit);
 
 #endif
