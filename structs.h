@@ -9,6 +9,6 @@ int isNum(char c);
 
 int isAlNum(char c);
 
-int getWord(char* word, int limit);
+int getWord(char* word, int lim);
 
 #endif

@@ -1,4 +1,5 @@
 #include <strings.h>
+#include <stdio.h>
 #include "structs.h"
 
 int isSpace(char c){
@@ -17,7 +18,7 @@ int isAlNum(char c){
 	return isAlpha(c) || isNum(c);
 }
 
-int getWord(char* word, int limit){
+int getWord(char* word, int lim){
 	int c;
 	char *w = word;
 
