@@ -33,7 +33,7 @@ int getWord(char* word, int lim){
 		w++;
 	}
 
-	if(!isAlpha(c)){
+	if(!isAlpha(c) && c != '\"'){
 		*w = '\0';
 		return c;
 	}

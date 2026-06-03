@@ -6,7 +6,9 @@
 
 int main(){
 	char *word = (char*)malloc(sizeof(char) * LIMIT);
-	getWord(word, LIMIT);
-	printf("%s\n", word);
+	
+	while(getWord(word, LIMIT) != EOF)
+		printf("%s\n", word);
 	free(word);
+	return 0;
 }
