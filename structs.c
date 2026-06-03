@@ -18,5 +18,28 @@ int isAlNum(char c){
 }
 
 int getWord(char* word, int limit){
-	;
+	int c;
+	char *w = word;
+
+	while(isSpace(c = getchar()));
+
+	if(c != EOF){
+		*w = c;
+		w++;
+	}
+
+	if(!isAlpha(c)){
+		*w = '\0';
+		return c;
+	}
+
+	for(; --lim > 0; w++){
+		if(!isAlNum(*w = getchar())){
+			ungetc(*w, stdin);
+			break;
+		}
+	}
+
+	*w = '\0';
+	return word[0];
 }
